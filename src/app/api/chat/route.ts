@@ -51,8 +51,7 @@ ANSWER
 --------------------
 `;
 
-    const apiKey = "AIzaSyBqCSNprvsmcPWSLgySD-o0uqVO4cB-bHI"; // test
-    // const ai = new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY});
+    const ai = new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY});
     const ai = new GoogleGenAI({ apiKey });
     const res = await ai.models.generateContent({
       model: "gemini-2.5-flash",
