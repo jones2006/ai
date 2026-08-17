@@ -51,8 +51,12 @@ ANSWER
 --------------------
 `;
 
+<<<<<<< HEAD
     const ai = new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY});
     const ai = new GoogleGenAI({ apiKey });
+=======
+    const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+>>>>>>> 3802fc0 (All features completed)
     const res = await ai.models.generateContent({
       model: "gemini-2.5-flash",
       contents: prompt,
